@@ -1,0 +1,10 @@
+$ node scripts/trazabilidad.mjs CAC-201
+# fecha: 2026-12-05T23:53:33.301Z
+
+Historial de CAC-201 en orden de registro
+CA-001 | 2026-10-12T09:00:00.000Z | REGISTRO | productor | cantidad 150
+CA-002 | 2026-10-12T10:00:00.000Z | DESPACHO | transportista | cantidad 150
+CA-003 | 2026-10-12T11:00:00.000Z | RECEPCION | exportador | cantidad 150
+La firma atribuye el registro; la veracidad de la entrega física requiere controles externos.
+
+# código de salida: 0

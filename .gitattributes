@@ -1,0 +1,10 @@
+# Código y documentación: siempre LF en el repositorio y en la copia de trabajo,
+# aunque el equipo tenga core.autocrlf=true (Windows).
+* text=auto eol=lf
+
+# Evidencias: Git no debe transformar ningún byte; sus SHA-256 están en evidencias/MANIFIESTO.json.
+evidencias/** -text
+
+*.png binary
+*.pdf binary
+*.docx binary

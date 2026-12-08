@@ -1,0 +1,581 @@
+{
+  "generado": "2026-12-05T23:53:33.606Z",
+  "sesion": "e0fa9c260d7ead2d",
+  "procedencia": {
+    "sesion": "artefactos públicos de la sesión principal (cadena, registro, checkpoint, inclusión y copias)",
+    "sintetica": "identidades nuevas creadas en memoria para escenarios que requieren firmar (X-F04, X-V01 a X-V04)"
+  },
+  "total": 51,
+  "correctas": 51,
+  "errores": 0,
+  "registros": [
+    {
+      "id": "X-E01",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "cantidad cero",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E02",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "cantidad decimal",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E03",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "cantidad como texto",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E04",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "cantidad fuera de entero seguro",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E05",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "tipo fuera del catálogo",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E06",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "tipo en minúsculas",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E07",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "campo obligatorio ausente (fecha)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E08",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "fecha sin milisegundos ni Z",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E09",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "fecha con desfase horario",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E10",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "fecha 2026-02-29 (año no bisiesto)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E11",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "hora 24:00",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E12",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "emisor \"__proto__\" (clave heredada)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E13",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "lote vacío",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E14",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "fecha bisiesta válida 2028-02-29",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-E15",
+      "requisito": "R1 contrato de datos",
+      "descripcion": "los seis eventos de la cadena cumplen el contrato",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-F01",
+      "requisito": "R2 autoría",
+      "descripcion": "las seis transacciones verifican contra la clave de su emisor",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-F02",
+      "requisito": "R2 autoría",
+      "descripcion": "evento del productor reasignado al transportista (misma firma)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-F03",
+      "requisito": "R2 autoría",
+      "descripcion": "firma del despacho (CA-002) pegada al registro (CA-001)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-F04",
+      "requisito": "R2 autoría",
+      "descripcion": "transacción que incluye su propia clave pública (se ignora y se rechaza)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sintetica"
+    },
+    {
+      "id": "X-F05",
+      "requisito": "R2 autoría",
+      "descripcion": "registro público con huella que no corresponde a la clave",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M01",
+      "requisito": "R3 inclusión",
+      "descripcion": "prueba de inclusion.json contra la raíz guardada",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M02",
+      "requisito": "R3 inclusión",
+      "descripcion": "firma alterada en la hoja",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M03",
+      "requisito": "R3 inclusión",
+      "descripcion": "posición declarada incorrecta (índice 1)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M04",
+      "requisito": "R3 inclusión",
+      "descripcion": "misma transacción contra la raíz del bloque 1",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M05",
+      "requisito": "R3 inclusión",
+      "descripcion": "CA-002 con su propia prueba (índice 1) en el bloque 0",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-M06",
+      "requisito": "R3 inclusión",
+      "descripcion": "raíz que el adversario recalcula para su transacción alterada (aceptada => la raíz debe ser confiable)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-Q01",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "4 validadores disponibles",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 4,
+        "organizaciones": 4,
+        "errores": []
+      }
+    },
+    {
+      "id": "X-Q02",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "3 disponibles (1 ausente)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": []
+      }
+    },
+    {
+      "id": "X-Q03",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "2 disponibles (2 ausentes): la propuesta se detiene",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 2,
+        "organizaciones": 2,
+        "errores": []
+      }
+    },
+    {
+      "id": "X-Q04",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "voto repetido + 3 votos válidos (política de cero votos incorrectos)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 3,
+        "organizaciones": 3,
+        "errores": [
+          "Validador duplicado."
+        ]
+      }
+    },
+    {
+      "id": "X-Q05",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "voto real del bloque 1 presentado para el bloque 0",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 2,
+        "organizaciones": 2,
+        "errores": [
+          "Voto con contenido o firma inválidos."
+        ]
+      }
+    },
+    {
+      "id": "X-Q06",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "firma de voto alterada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 2,
+        "organizaciones": 2,
+        "errores": [
+          "Voto con contenido o firma inválidos."
+        ]
+      }
+    },
+    {
+      "id": "X-Q07",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "registro atribuye 2 claves a la misma organización (4 votos, 3 organizaciones)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 4,
+        "organizaciones": 3,
+        "errores": []
+      }
+    },
+    {
+      "id": "X-Q08",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "mismo registro, sin el voto del exportador (3 votos, 2 organizaciones)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 3,
+        "organizaciones": 2,
+        "errores": []
+      }
+    },
+    {
+      "id": "X-Q09",
+      "requisito": "R4 quórum e independencia",
+      "descripcion": "votos no son un arreglo",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "votosValidos": 0,
+        "organizaciones": 0,
+        "errores": [
+          "Votos inválidos."
+        ]
+      }
+    },
+    {
+      "id": "X-C01",
+      "requisito": "R5 integridad de la cadena",
+      "descripcion": "cadena.json con registro público y checkpoint",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-C02",
+      "requisito": "R5 integridad de la cadena",
+      "descripcion": "CAC-201 150->140 sacos con hashes recalculados (firmas y votos antiguos)",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "errores": [
+          "Autoría inválida en bloque 0.",
+          "Quórum inválido en bloque 0.",
+          "Quórum inválido en bloque 1.",
+          "Quórum inválido en bloque 2."
+        ]
+      }
+    },
+    {
+      "id": "X-C03",
+      "requisito": "R5 integridad de la cadena",
+      "descripcion": "reordenamiento de bloques 1 y 2",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "errores": [
+          "Enlace o cabecera inválidos en bloque 1.",
+          "Enlace o cabecera inválidos en bloque 2."
+        ]
+      }
+    },
+    {
+      "id": "X-C04",
+      "requisito": "R5 checkpoint",
+      "descripcion": "prefijo de 2 bloques sin referencia (internamente válido)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-C05",
+      "requisito": "R5 checkpoint",
+      "descripcion": "prefijo de 2 bloques frente al checkpoint confiable",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "errores": [
+          "La cadena difiere de la referencia confiable."
+        ]
+      }
+    },
+    {
+      "id": "X-C06",
+      "requisito": "R5 checkpoint",
+      "descripcion": "prefijo frente a un checkpoint REEMPLAZADO por el adversario (aceptado)",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-C07",
+      "requisito": "R5 checkpoint",
+      "descripcion": "checkpoint de otra red",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-C08",
+      "requisito": "R5 robustez",
+      "descripcion": "cadena vacía",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-N01",
+      "requisito": "R6 replicación",
+      "descripcion": "cuatro copias del ledger con SHA-256 idéntico a cadena.json",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "hashCadena": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41",
+        "hashesNodos": {
+          "cooperativa.json": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41",
+          "exportador.json": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41",
+          "productor.json": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41",
+          "transportista.json": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+        }
+      }
+    },
+    {
+      "id": "X-N02",
+      "requisito": "R6 replicación",
+      "descripcion": "cada copia supera validarCadena con el checkpoint",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-N03",
+      "requisito": "R6 replicación",
+      "descripcion": "copia del exportador con CA-006 90->85 sacos",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sesion"
+    },
+    {
+      "id": "X-T01",
+      "requisito": "R7 trazabilidad",
+      "descripcion": "ambos lotes: orden REGISTRO>DESPACHO>RECEPCION, cantidades y fechas consistentes",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sesion",
+      "detalle": {
+        "CAC-201": {
+          "secuencia": [
+            "CA-001:REGISTRO:productor:150",
+            "CA-002:DESPACHO:transportista:150",
+            "CA-003:RECEPCION:exportador:150"
+          ],
+          "ordenTipos": true,
+          "cantidadesConsistentes": true,
+          "fechasCrecientes": true
+        },
+        "CAC-202": {
+          "secuencia": [
+            "CA-004:REGISTRO:productor:90",
+            "CA-005:DESPACHO:transportista:90",
+            "CA-006:RECEPCION:exportador:90"
+          ],
+          "ordenTipos": true,
+          "cantidadesConsistentes": true,
+          "fechasCrecientes": true
+        }
+      }
+    },
+    {
+      "id": "X-V01",
+      "requisito": "R8 veracidad vs. integridad",
+      "descripcion": "despacho de 140 sacos (registrados 150) firmado por el transportista legítimo: la cadena lo ACEPTA",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sintetica",
+      "detalle": {
+        "nota": "Integridad y autoría no prueban veracidad física; se requiere regla de conciliación por lote."
+      }
+    },
+    {
+      "id": "X-V02",
+      "requisito": "R4 independencia",
+      "descripcion": "una sola persona con las claves de 3 organizaciones: el programa ACEPTA el quórum",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sintetica",
+      "detalle": {
+        "nota": "El software cuenta claves atribuidas; la independencia real exige gobierno y verificación externa."
+      }
+    },
+    {
+      "id": "X-V03",
+      "requisito": "R5 raíz de confianza",
+      "descripcion": "historial reescrito con registro y checkpoint del adversario: aceptado con SUS referencias",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK",
+      "procedencia": "sintetica"
+    },
+    {
+      "id": "X-V04",
+      "requisito": "R5 raíz de confianza",
+      "descripcion": "el mismo historial reescrito frente al registro y checkpoint legítimos: rechazado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK",
+      "procedencia": "sintetica"
+    }
+  ]
+}

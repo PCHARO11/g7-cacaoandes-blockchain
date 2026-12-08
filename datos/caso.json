@@ -1,0 +1,60 @@
+{
+  "nombre": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "organizaciones": [
+    "productor",
+    "cooperativa",
+    "transportista",
+    "exportador"
+  ],
+  "eventos": [
+    {
+      "id": "CA-001",
+      "lote": "CAC-201",
+      "tipo": "REGISTRO",
+      "emisor": "productor",
+      "cantidad": 150,
+      "fecha": "2026-10-12T09:00:00.000Z"
+    },
+    {
+      "id": "CA-002",
+      "lote": "CAC-201",
+      "tipo": "DESPACHO",
+      "emisor": "transportista",
+      "cantidad": 150,
+      "fecha": "2026-10-12T10:00:00.000Z"
+    },
+    {
+      "id": "CA-003",
+      "lote": "CAC-201",
+      "tipo": "RECEPCION",
+      "emisor": "exportador",
+      "cantidad": 150,
+      "fecha": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "CA-004",
+      "lote": "CAC-202",
+      "tipo": "REGISTRO",
+      "emisor": "productor",
+      "cantidad": 90,
+      "fecha": "2026-10-13T09:00:00.000Z"
+    },
+    {
+      "id": "CA-005",
+      "lote": "CAC-202",
+      "tipo": "DESPACHO",
+      "emisor": "transportista",
+      "cantidad": 90,
+      "fecha": "2026-10-13T10:00:00.000Z"
+    },
+    {
+      "id": "CA-006",
+      "lote": "CAC-202",
+      "tipo": "RECEPCION",
+      "emisor": "exportador",
+      "cantidad": 90,
+      "fecha": "2026-10-13T11:00:00.000Z"
+    }
+  ]
+}

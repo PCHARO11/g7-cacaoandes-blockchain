@@ -1,0 +1,9 @@
+$ node scripts/diagnostico.mjs
+# fecha: 2026-12-05T23:53:30.378Z
+
+Entorno correcto: Node.js 24.23.0
+Caso: CacaoAndes; 6 eventos; 4 organizaciones.
+SHA-256 disponible: true
+Las seis funciones de src/actividad.mjs constituyen el trabajo práctico.
+
+# código de salida: 0

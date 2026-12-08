@@ -1,0 +1,187 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 29,
+  "correctas": 29,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "E01 evento completo y permitido",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "E02 cantidad negativa",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E03 emisor no admitido",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E04 fecha imposible",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E05 campo inesperado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "F01 firma del emisor autorizado",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "F02 contenido modificado conserva firma antigua",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "F03 firma válida de una identidad diferente",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "F04 firma reutilizada en otra red",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q01 cuatro validadores independientes",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q02 un validador ausente quedan tres",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q03 dos validadores ausentes",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q04 un voto repetido no aumenta el poder",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q05 tres firmas bajo una sola organización",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q06 voto de identidad desconocida",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "Q07 firmas válidas para otro bloque",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "M01 inclusión contra raíz de referencia",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "M02 transacción modificada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "M03 hermano alterado en la prueba",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C01 historial íntegro y certificado",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "C02 alteración de un registro",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C03 recálculo de hashes no renueva firmas",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C04 truncamiento frente a checkpoint confiable",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C05 un prefijo válido requiere referencia para detectar truncamiento",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "C06 evento repetido aunque se vuelva a firmar el bloque",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "R01 respaldo y contraseña correctos",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "R02 contraseña incorrecta",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "R03 identidad recuperada diferente a la autorizada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "R04 respaldo cifrado manipulado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

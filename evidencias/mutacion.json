@@ -1,0 +1,147 @@
+{
+  "sesion": "e0fa9c260d7ead2d",
+  "total": 12,
+  "eliminados": 11,
+  "equivalentes": 1,
+  "sobrevivientes": 0,
+  "noAplicados": 0,
+  "erroresEjecucion": 0,
+  "resultados": [
+    {
+      "id": "MU01",
+      "descripcion": "validarEvento acepta cantidad 0 (<= por <)",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 0,
+      "detectadoPor": [],
+      "adicionalesFallidas": [
+        "X-E01"
+      ]
+    },
+    {
+      "id": "MU02",
+      "descripcion": "validarEvento omite el viaje de ida y vuelta de la fecha",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "E04 fecha imposible"
+      ],
+      "adicionalesFallidas": [
+        "X-E10",
+        "X-E11"
+      ]
+    },
+    {
+      "id": "MU03",
+      "descripcion": "validarEvento admite campos adicionales",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "E05 campo inesperado"
+      ],
+      "adicionalesFallidas": []
+    },
+    {
+      "id": "MU04",
+      "descripcion": "validarEvento no comprueba el emisor",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "E03 emisor no admitido"
+      ],
+      "adicionalesFallidas": [
+        "X-E12"
+      ]
+    },
+    {
+      "id": "MU05",
+      "descripcion": "verificarAutoria ignora la red recibida",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "F04 firma reutilizada en otra red"
+      ],
+      "adicionalesFallidas": []
+    },
+    {
+      "id": "MU06",
+      "descripcion": "verificarAutoria no comprueba la huella publicada",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 0,
+      "detectadoPor": [],
+      "adicionalesFallidas": [
+        "X-F05"
+      ]
+    },
+    {
+      "id": "MU07",
+      "descripcion": "evaluarQuorum tolera votos incorrectos",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "Q06 voto de identidad desconocida"
+      ],
+      "adicionalesFallidas": [
+        "X-Q04"
+      ]
+    },
+    {
+      "id": "MU08",
+      "descripcion": "evaluarQuorum no exige 3 organizaciones",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "Q05 tres firmas bajo una sola organización"
+      ],
+      "adicionalesFallidas": [
+        "X-Q08"
+      ]
+    },
+    {
+      "id": "MU09",
+      "descripcion": "evaluarQuorum exige solo 2 votos",
+      "estado": "EQUIVALENTE",
+      "pruebasFallidas": 0,
+      "detectadoPor": [],
+      "adicionalesFallidas": [],
+      "justificacion": "examinarVotos cuenta como máximo una organización por voto válido, por lo que organizaciones <= votosValidos. Con el mínimo de tres organizaciones vigente, tres organizaciones implican al menos tres votos válidos: reducir el mínimo de votos a dos no cambia ningún resultado posible bajo el contrato actual."
+    },
+    {
+      "id": "MU10",
+      "descripcion": "validarCadena descarta el checkpoint",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "C04 truncamiento frente a checkpoint confiable"
+      ],
+      "adicionalesFallidas": [
+        "X-C05",
+        "X-C07"
+      ]
+    },
+    {
+      "id": "MU11",
+      "descripcion": "recuperarCapacidad no compara la huella",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 1,
+      "detectadoPor": [
+        "R03 identidad recuperada diferente a la autorizada"
+      ],
+      "adicionalesFallidas": []
+    },
+    {
+      "id": "MU12",
+      "descripcion": "verificarInclusion acepta sin comprobar",
+      "estado": "ELIMINADO",
+      "pruebasFallidas": 2,
+      "detectadoPor": [
+        "M02 transacción modificada",
+        "M03 hermano alterado en la prueba"
+      ],
+      "adicionalesFallidas": [
+        "X-M02",
+        "X-M03",
+        "X-M04"
+      ]
+    }
+  ]
+}

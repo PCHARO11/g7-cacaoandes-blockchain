@@ -1,0 +1,49 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 6,
+  "correctas": 6,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "C01 historial íntegro y certificado",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "C02 alteración de un registro",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C03 recálculo de hashes no renueva firmas",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C04 truncamiento frente a checkpoint confiable",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "C05 un prefijo válido requiere referencia para detectar truncamiento",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "C06 evento repetido aunque se vuelva a firmar el bloque",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

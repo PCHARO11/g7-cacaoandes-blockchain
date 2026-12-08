@@ -1,0 +1,13 @@
+$ node scripts/ejecutar.mjs --grupo=E
+# fecha: 2026-12-05T23:53:31.055Z
+
+[OK] E01 evento completo y permitido
+[OK] E02 cantidad negativa
+[OK] E03 emisor no admitido
+[OK] E04 fecha imposible
+[OK] E05 campo inesperado
+
+Comprobaciones correctas: 5/5
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0

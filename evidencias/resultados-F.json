@@ -1,0 +1,37 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 4,
+  "correctas": 4,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "F01 firma del emisor autorizado",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "F02 contenido modificado conserva firma antigua",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "F03 firma válida de una identidad diferente",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "F04 firma reutilizada en otra red",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

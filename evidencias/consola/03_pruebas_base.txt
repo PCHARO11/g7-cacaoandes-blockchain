@@ -1,0 +1,23 @@
+$ node --test test/base.test.mjs
+# fecha: 2026-12-05T23:53:30.875Z
+
+✔ B01 vector conocido SHA-256 (2.0861ms)
+✔ B02 el orden de campos no altera la representación canónica (0.3208ms)
+✔ B03 se rechazan valores no admitidos (0.3639ms)
+✔ B04 Merkle admite una sola hoja (0.7873ms)
+✔ B05 Merkle comprueba cada hoja de un árbol impar (1.0796ms)
+✔ B06 una prueba no acepta una posición fuera del árbol (0.3735ms)
+✔ B07 firmas separadas por dominio (5.1855ms)
+✔ B08 respaldo recupera la misma huella pública (127.6187ms)
+✔ B09 una contraseña incorrecta no recupera la clave (86.6958ms)
+✔ B10 el formato del respaldo limita los parámetros de derivación (44.2137ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.5061
+
+# código de salida: 0

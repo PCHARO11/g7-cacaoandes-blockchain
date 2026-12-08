@@ -1,0 +1,15 @@
+$ node scripts/ejecutar.mjs --grupo=Q
+# fecha: 2026-12-05T23:53:31.613Z
+
+[OK] Q01 cuatro validadores independientes
+[OK] Q02 un validador ausente quedan tres
+[OK] Q03 dos validadores ausentes
+[OK] Q04 un voto repetido no aumenta el poder
+[OK] Q05 tres firmas bajo una sola organización
+[OK] Q06 voto de identidad desconocida
+[OK] Q07 firmas válidas para otro bloque
+
+Comprobaciones correctas: 7/7
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0

@@ -1,0 +1,43 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 5,
+  "correctas": 5,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "E01 evento completo y permitido",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "E02 cantidad negativa",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E03 emisor no admitido",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E04 fecha imposible",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "E05 campo inesperado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

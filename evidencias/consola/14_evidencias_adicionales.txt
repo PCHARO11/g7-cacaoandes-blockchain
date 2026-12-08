@@ -1,0 +1,58 @@
+$ node scripts/evidencias_adicionales.mjs salidas
+# fecha: 2026-12-05T23:53:33.619Z
+
+[OK] X-E01 cantidad cero -> false
+[OK] X-E02 cantidad decimal -> false
+[OK] X-E03 cantidad como texto -> false
+[OK] X-E04 cantidad fuera de entero seguro -> false
+[OK] X-E05 tipo fuera del catálogo -> false
+[OK] X-E06 tipo en minúsculas -> false
+[OK] X-E07 campo obligatorio ausente (fecha) -> false
+[OK] X-E08 fecha sin milisegundos ni Z -> false
+[OK] X-E09 fecha con desfase horario -> false
+[OK] X-E10 fecha 2026-02-29 (año no bisiesto) -> false
+[OK] X-E11 hora 24:00 -> false
+[OK] X-E12 emisor "__proto__" (clave heredada) -> false
+[OK] X-E13 lote vacío -> false
+[OK] X-E14 fecha bisiesta válida 2028-02-29 -> true
+[OK] X-E15 los seis eventos de la cadena cumplen el contrato -> true
+[OK] X-F01 las seis transacciones verifican contra la clave de su emisor -> true
+[OK] X-F02 evento del productor reasignado al transportista (misma firma) -> false
+[OK] X-F03 firma del despacho (CA-002) pegada al registro (CA-001) -> false
+[OK] X-F04 transacción que incluye su propia clave pública (se ignora y se rechaza) -> false
+[OK] X-F05 registro público con huella que no corresponde a la clave -> false
+[OK] X-M01 prueba de inclusion.json contra la raíz guardada -> true
+[OK] X-M02 firma alterada en la hoja -> false
+[OK] X-M03 posición declarada incorrecta (índice 1) -> false
+[OK] X-M04 misma transacción contra la raíz del bloque 1 -> false
+[OK] X-M05 CA-002 con su propia prueba (índice 1) en el bloque 0 -> true
+[OK] X-M06 raíz que el adversario recalcula para su transacción alterada (aceptada => la raíz debe ser confiable) -> true
+[OK] X-Q01 4 validadores disponibles -> true
+[OK] X-Q02 3 disponibles (1 ausente) -> true
+[OK] X-Q03 2 disponibles (2 ausentes): la propuesta se detiene -> false
+[OK] X-Q04 voto repetido + 3 votos válidos (política de cero votos incorrectos) -> false
+[OK] X-Q05 voto real del bloque 1 presentado para el bloque 0 -> false
+[OK] X-Q06 firma de voto alterada -> false
+[OK] X-Q07 registro atribuye 2 claves a la misma organización (4 votos, 3 organizaciones) -> true
+[OK] X-Q08 mismo registro, sin el voto del exportador (3 votos, 2 organizaciones) -> false
+[OK] X-Q09 votos no son un arreglo -> false
+[OK] X-C01 cadena.json con registro público y checkpoint -> true
+[OK] X-C02 CAC-201 150->140 sacos con hashes recalculados (firmas y votos antiguos) -> false
+[OK] X-C03 reordenamiento de bloques 1 y 2 -> false
+[OK] X-C04 prefijo de 2 bloques sin referencia (internamente válido) -> true
+[OK] X-C05 prefijo de 2 bloques frente al checkpoint confiable -> false
+[OK] X-C06 prefijo frente a un checkpoint REEMPLAZADO por el adversario (aceptado) -> true
+[OK] X-C07 checkpoint de otra red -> false
+[OK] X-C08 cadena vacía -> false
+[OK] X-N01 cuatro copias del ledger con SHA-256 idéntico a cadena.json -> true
+[OK] X-N02 cada copia supera validarCadena con el checkpoint -> true
+[OK] X-N03 copia del exportador con CA-006 90->85 sacos -> false
+[OK] X-T01 ambos lotes: orden REGISTRO>DESPACHO>RECEPCION, cantidades y fechas consistentes -> true
+[OK] X-V01 despacho de 140 sacos (registrados 150) firmado por el transportista legítimo: la cadena lo ACEPTA -> true
+[OK] X-V02 una sola persona con las claves de 3 organizaciones: el programa ACEPTA el quórum -> true
+[OK] X-V03 historial reescrito con registro y checkpoint del adversario: aceptado con SUS referencias -> true
+[OK] X-V04 el mismo historial reescrito frente al registro y checkpoint legítimos: rechazado -> false
+
+Evidencias adicionales correctas: 51/51
+
+# código de salida: 0

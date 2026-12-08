@@ -1,0 +1,12 @@
+$ node scripts/ejecutar.mjs --grupo=F
+# fecha: 2026-12-05T23:53:31.241Z
+
+[OK] F01 firma del emisor autorizado
+[OK] F02 contenido modificado conserva firma antigua
+[OK] F03 firma válida de una identidad diferente
+[OK] F04 firma reutilizada en otra red
+
+Comprobaciones correctas: 4/4
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0

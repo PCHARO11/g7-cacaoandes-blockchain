@@ -1,0 +1,217 @@
+{
+  "generado": "2026-12-05T23:53:44.504Z",
+  "node": "v24.23.0",
+  "sesion": "e0fa9c260d7ead2d",
+  "nota": "SHA-256 de cada evidencia para detectar cambios accidentales o parciales. No es una firma digital ni una referencia externa.",
+  "pasos": [
+    {
+      "paso": "01_version",
+      "comando": "node --version",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "02_diagnostico",
+      "comando": "node scripts/diagnostico.mjs",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "03_pruebas_base",
+      "comando": "node --test test/base.test.mjs",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "04_grupo_E",
+      "comando": "node scripts/ejecutar.mjs --grupo=E",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "05_grupo_F",
+      "comando": "node scripts/ejecutar.mjs --grupo=F",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "06_grupo_M",
+      "comando": "node scripts/ejecutar.mjs --grupo=M",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "07_grupo_Q",
+      "comando": "node scripts/ejecutar.mjs --grupo=Q",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "08_grupo_C",
+      "comando": "node scripts/ejecutar.mjs --grupo=C",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "09_grupo_R",
+      "comando": "node scripts/ejecutar.mjs --grupo=R",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "10_ejecucion_completa",
+      "comando": "node scripts/ejecutar.mjs",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "11_pruebas_39",
+      "comando": "node --test test/base.test.mjs test/actividad.test.mjs",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "12_trazabilidad_CAC-201",
+      "comando": "node scripts/trazabilidad.mjs CAC-201",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "13_trazabilidad_CAC-202",
+      "comando": "node scripts/trazabilidad.mjs CAC-202",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "14_evidencias_adicionales",
+      "comando": "node scripts/evidencias_adicionales.mjs salidas",
+      "codigoSalida": 0
+    },
+    {
+      "paso": "15_mutacion",
+      "comando": "node scripts/mutacion.mjs salidas",
+      "codigoSalida": 0
+    }
+  ],
+  "archivos": [
+    {
+      "archivo": "cadena.json",
+      "sha256": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+    },
+    {
+      "archivo": "consola/01_version.txt",
+      "sha256": "d7640992901c2e51bae66a2ec5ab2ef1795fc09a33f223b14966c0e2bbe74214"
+    },
+    {
+      "archivo": "consola/02_diagnostico.txt",
+      "sha256": "a9efbbc790da27afd59336e241affbec4674904d223b0e6924ac51c2c0a5441f"
+    },
+    {
+      "archivo": "consola/03_pruebas_base.txt",
+      "sha256": "e066f3290a220c25e7a30d0029c2aef1d9f7c0b61ee157b34eec276657070394"
+    },
+    {
+      "archivo": "consola/04_grupo_E.txt",
+      "sha256": "862b1acb901f46b6b489e7a4ceaf220e97ebe8c4818da7dff867e55292bd44d9"
+    },
+    {
+      "archivo": "consola/05_grupo_F.txt",
+      "sha256": "2e4e4e63f5620543eb2ca72f4be52225fc8c429eef937d1395fe3efb84936cfb"
+    },
+    {
+      "archivo": "consola/06_grupo_M.txt",
+      "sha256": "e9fa828481317389b3089cd179c2922da084e6e3dc4d115f38d97bd616a803c1"
+    },
+    {
+      "archivo": "consola/07_grupo_Q.txt",
+      "sha256": "985acae26b91402f78a746260c3992d0f9e332f8f52a2e5d1bad8e50c5edb480"
+    },
+    {
+      "archivo": "consola/08_grupo_C.txt",
+      "sha256": "1461d58beb682f84251425c40225201191277411ae301887f31c357473d5f1b4"
+    },
+    {
+      "archivo": "consola/09_grupo_R.txt",
+      "sha256": "f3aa00493f9cce42eb3fa44333e8f04776fe3de6e16a2fe52409db3f5fa47948"
+    },
+    {
+      "archivo": "consola/10_ejecucion_completa.txt",
+      "sha256": "35c008f5bc807af5fb44c7b196829a9e802333d5806e5da0d3d66209f2feda91"
+    },
+    {
+      "archivo": "consola/11_pruebas_39.txt",
+      "sha256": "000d4d8fa8d9e585f520db6cf691aee550284f47f4fa26fadbaa29e125e9652c"
+    },
+    {
+      "archivo": "consola/12_trazabilidad_CAC-201.txt",
+      "sha256": "8d0105f56f49408028219d4ad64aeeea5597353f664a2d0bb2254796d8ca136f"
+    },
+    {
+      "archivo": "consola/13_trazabilidad_CAC-202.txt",
+      "sha256": "233ea6b7281021e0bf1f79fc04af7aca972d3087ddadb147fae753bba3a52b35"
+    },
+    {
+      "archivo": "consola/14_evidencias_adicionales.txt",
+      "sha256": "6af694868696f1a447302f370f47a4d082e0313e3e5bda9e421f935ada34ea60"
+    },
+    {
+      "archivo": "consola/15_mutacion.txt",
+      "sha256": "2e65a4d73e5f680d57ef123a5c82bb8a41e2f4deff7c9174a0d4da4226816c6f"
+    },
+    {
+      "archivo": "evidencias_adicionales.json",
+      "sha256": "472e45cdbce65480b25fedf3862b84da010a28190be1eb8566160b6b3d0eeafa"
+    },
+    {
+      "archivo": "inclusion.json",
+      "sha256": "1da86b4ce931eb1da5dcf988520659733874aeb8150b2a25b557b54761b0c013"
+    },
+    {
+      "archivo": "mutacion.json",
+      "sha256": "568b5622634476bccf8b000a50b55e99b76f2509214401f2aa4411f4196af811"
+    },
+    {
+      "archivo": "nodos/cooperativa.json",
+      "sha256": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+    },
+    {
+      "archivo": "nodos/exportador.json",
+      "sha256": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+    },
+    {
+      "archivo": "nodos/productor.json",
+      "sha256": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+    },
+    {
+      "archivo": "nodos/transportista.json",
+      "sha256": "4bf6bad495a62e032b9705e07c3d8862f96192857e761bd00ab28a76bab8fc41"
+    },
+    {
+      "archivo": "referencias/checkpoint.json",
+      "sha256": "b20566f09d89a1d05aaad2ae8623ce1fe56d579fb5ebbf4faa8fda6ed782fb0f"
+    },
+    {
+      "archivo": "referencias/registro_publico.json",
+      "sha256": "73e64a5eb125f8edfd0d6d0defb3826d82bdb6f2585fabf2c213d0a469bfa431"
+    },
+    {
+      "archivo": "respaldo_cifrado.json",
+      "sha256": "1ce58a688f0ab1480f924ecd657f31b3963e41af13f508e8232d3de02f80efa2"
+    },
+    {
+      "archivo": "resultados-C.json",
+      "sha256": "c0d80afcd99045ae81d88f243264685b384b5b6fd7ea8a443d3e374b233142ec"
+    },
+    {
+      "archivo": "resultados-E.json",
+      "sha256": "392df9da73e899edbb54ca68787e356b8d9a9837944b8a3492a6176df2f68925"
+    },
+    {
+      "archivo": "resultados-F.json",
+      "sha256": "0802e028b443175a94811fe5b84203459a7ab0ee76f20378368b251708f0c604"
+    },
+    {
+      "archivo": "resultados-M.json",
+      "sha256": "1f2c436d38dbf97e2e42fb4023ac31b02f7719137920dade4fb245b3be3f5451"
+    },
+    {
+      "archivo": "resultados-Q.json",
+      "sha256": "afc61277d25c1693d13aabb9c9455e9b0386a35b244c3b9b5b63c9bd5c096965"
+    },
+    {
+      "archivo": "resultados-R.json",
+      "sha256": "1ed6aa73206d1eaa5fcdfe338e8177f821137d23933143654978ae2162d8e289"
+    },
+    {
+      "archivo": "resultados.json",
+      "sha256": "545e56468f9dab4ee97bc2cb80c9291717a650208a8e4b1e75de0d2475ec2974"
+    }
+  ]
+}

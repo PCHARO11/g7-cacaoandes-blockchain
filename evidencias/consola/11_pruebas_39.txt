@@ -1,0 +1,52 @@
+$ node --test test/base.test.mjs test/actividad.test.mjs
+# fecha: 2026-12-05T23:53:33.198Z
+
+✔ E01 evento completo y permitido (2.5053ms)
+✔ E02 cantidad negativa (0.2207ms)
+✔ E03 emisor no admitido (0.1523ms)
+✔ E04 fecha imposible (0.2291ms)
+✔ E05 campo inesperado (0.2541ms)
+✔ F01 firma del emisor autorizado (1.4296ms)
+✔ F02 contenido modificado conserva firma antigua (0.8655ms)
+✔ F03 firma válida de una identidad diferente (0.7955ms)
+✔ F04 firma reutilizada en otra red (0.7133ms)
+✔ Q01 cuatro validadores independientes (1.3122ms)
+✔ Q02 un validador ausente quedan tres (0.9517ms)
+✔ Q03 dos validadores ausentes (1.0901ms)
+✔ Q04 un voto repetido no aumenta el poder (0.9299ms)
+✔ Q05 tres firmas bajo una sola organización (1.2998ms)
+✔ Q06 voto de identidad desconocida (1.2531ms)
+✔ Q07 firmas válidas para otro bloque (0.6244ms)
+✔ M01 inclusión contra raíz de referencia (0.5167ms)
+✔ M02 transacción modificada (0.2289ms)
+✔ M03 hermano alterado en la prueba (0.2153ms)
+✔ C01 historial íntegro y certificado (5.9501ms)
+✔ C02 alteración de un registro (6.2892ms)
+✔ C03 recálculo de hashes no renueva firmas (3.0123ms)
+✔ C04 truncamiento frente a checkpoint confiable (3.2028ms)
+✔ C05 un prefijo válido requiere referencia para detectar truncamiento (3.3853ms)
+✔ C06 evento repetido aunque se vuelva a firmar el bloque (6.0738ms)
+✔ R01 respaldo y contraseña correctos (53.3567ms)
+✔ R02 contraseña incorrecta (45.506ms)
+✔ R03 identidad recuperada diferente a la autorizada (43.3989ms)
+✔ R04 respaldo cifrado manipulado (44.4625ms)
+✔ B01 vector conocido SHA-256 (2.3548ms)
+✔ B02 el orden de campos no altera la representación canónica (0.312ms)
+✔ B03 se rechazan valores no admitidos (0.3432ms)
+✔ B04 Merkle admite una sola hoja (0.6356ms)
+✔ B05 Merkle comprueba cada hoja de un árbol impar (0.8059ms)
+✔ B06 una prueba no acepta una posición fuera del árbol (0.3154ms)
+✔ B07 firmas separadas por dominio (4.2637ms)
+✔ B08 respaldo recupera la misma huella pública (118.6046ms)
+✔ B09 una contraseña incorrecta no recupera la clave (91.8331ms)
+✔ B10 el formato del respaldo limita los parámetros de derivación (48.429ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 463.5829
+
+# código de salida: 0

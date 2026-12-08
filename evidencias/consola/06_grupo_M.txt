@@ -1,0 +1,11 @@
+$ node scripts/ejecutar.mjs --grupo=M
+# fecha: 2026-12-05T23:53:31.432Z
+
+[OK] M01 inclusión contra raíz de referencia
+[OK] M02 transacción modificada
+[OK] M03 hermano alterado en la prueba
+
+Comprobaciones correctas: 3/3
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0

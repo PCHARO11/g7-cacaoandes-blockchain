@@ -1,0 +1,12 @@
+$ node scripts/ejecutar.mjs --grupo=R
+# fecha: 2026-12-05T23:53:32.152Z
+
+[OK] R01 respaldo y contraseña correctos
+[OK] R02 contraseña incorrecta
+[OK] R03 identidad recuperada diferente a la autorizada
+[OK] R04 respaldo cifrado manipulado
+
+Comprobaciones correctas: 4/4
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0

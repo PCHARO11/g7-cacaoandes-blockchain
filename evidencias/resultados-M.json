@@ -1,0 +1,31 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 3,
+  "correctas": 3,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "M01 inclusión contra raíz de referencia",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "M02 transacción modificada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "M03 hermano alterado en la prueba",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

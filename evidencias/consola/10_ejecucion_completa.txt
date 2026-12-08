@@ -1,0 +1,38 @@
+$ node scripts/ejecutar.mjs
+# fecha: 2026-12-05T23:53:32.672Z
+
+[OK] E01 evento completo y permitido
+[OK] E02 cantidad negativa
+[OK] E03 emisor no admitido
+[OK] E04 fecha imposible
+[OK] E05 campo inesperado
+[OK] F01 firma del emisor autorizado
+[OK] F02 contenido modificado conserva firma antigua
+[OK] F03 firma válida de una identidad diferente
+[OK] F04 firma reutilizada en otra red
+[OK] Q01 cuatro validadores independientes
+[OK] Q02 un validador ausente quedan tres
+[OK] Q03 dos validadores ausentes
+[OK] Q04 un voto repetido no aumenta el poder
+[OK] Q05 tres firmas bajo una sola organización
+[OK] Q06 voto de identidad desconocida
+[OK] Q07 firmas válidas para otro bloque
+[OK] M01 inclusión contra raíz de referencia
+[OK] M02 transacción modificada
+[OK] M03 hermano alterado en la prueba
+[OK] C01 historial íntegro y certificado
+[OK] C02 alteración de un registro
+[OK] C03 recálculo de hashes no renueva firmas
+[OK] C04 truncamiento frente a checkpoint confiable
+[OK] C05 un prefijo válido requiere referencia para detectar truncamiento
+[OK] C06 evento repetido aunque se vuelva a firmar el bloque
+[OK] R01 respaldo y contraseña correctos
+[OK] R02 contraseña incorrecta
+[OK] R03 identidad recuperada diferente a la autorizada
+[OK] R04 respaldo cifrado manipulado
+
+Comprobaciones correctas: 29/29
+Se generaron la cadena, cuatro copias, prueba de inclusión y respaldo cifrado en salidas/.
+La contraseña temporal solo existió en memoria; la recuperación se comprobó durante esta ejecución.
+
+# código de salida: 0

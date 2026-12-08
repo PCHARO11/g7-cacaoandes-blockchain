@@ -1,0 +1,20 @@
+$ node scripts/mutacion.mjs salidas
+# fecha: 2026-12-05T23:53:44.176Z
+
+Línea base sin mutar: 39/39 pruebas y 0 errores adicionales (sesión e0fa9c260d7ead2d).
+[ELIMINADO] MU01 validarEvento acepta cantidad 0 (<= por <) | originales: 0 [] | adicionales: ["X-E01"]
+[ELIMINADO] MU02 validarEvento omite el viaje de ida y vuelta de la fecha | originales: 1 ["E04 fecha imposible"] | adicionales: ["X-E10","X-E11"]
+[ELIMINADO] MU03 validarEvento admite campos adicionales | originales: 1 ["E05 campo inesperado"] | adicionales: []
+[ELIMINADO] MU04 validarEvento no comprueba el emisor | originales: 1 ["E03 emisor no admitido"] | adicionales: ["X-E12"]
+[ELIMINADO] MU05 verificarAutoria ignora la red recibida | originales: 1 ["F04 firma reutilizada en otra red"] | adicionales: []
+[ELIMINADO] MU06 verificarAutoria no comprueba la huella publicada | originales: 0 [] | adicionales: ["X-F05"]
+[ELIMINADO] MU07 evaluarQuorum tolera votos incorrectos | originales: 1 ["Q06 voto de identidad desconocida"] | adicionales: ["X-Q04"]
+[ELIMINADO] MU08 evaluarQuorum no exige 3 organizaciones | originales: 1 ["Q05 tres firmas bajo una sola organización"] | adicionales: ["X-Q08"]
+[EQUIVALENTE] MU09 evaluarQuorum exige solo 2 votos | originales: 0 [] | adicionales: []
+[ELIMINADO] MU10 validarCadena descarta el checkpoint | originales: 1 ["C04 truncamiento frente a checkpoint confiable"] | adicionales: ["X-C05","X-C07"]
+[ELIMINADO] MU11 recuperarCapacidad no compara la huella | originales: 1 ["R03 identidad recuperada diferente a la autorizada"] | adicionales: []
+[ELIMINADO] MU12 verificarInclusion acepta sin comprobar | originales: 2 ["M02 transacción modificada","M03 hermano alterado en la prueba"] | adicionales: ["X-M02","X-M03","X-M04"]
+
+Mutantes eliminados: 11/12; no equivalentes eliminados: 11/11.
+
+# código de salida: 0

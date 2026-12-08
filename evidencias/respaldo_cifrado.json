@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "algoritmo": "aes-256-gcm",
+  "kdf": "scrypt",
+  "N": 16384,
+  "r": 8,
+  "p": 1,
+  "sal": "f05f78e6b7043dac94abd181edc4a301",
+  "iv": "049ed143cd228ec680966995",
+  "etiqueta": "7f660bd58db2cd780959402a6eb2b577",
+  "contenido": "a31ad69ac7489fc396bfa444a75d049650acbc925b7971eae8015b890b33b2c4985c39ca440a987ee15c824d5f8647cf"
+}

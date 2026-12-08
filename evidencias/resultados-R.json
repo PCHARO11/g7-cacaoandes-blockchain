@@ -1,0 +1,37 @@
+{
+  "caso": "CacaoAndes",
+  "red": "cacaoandes-aula-s1",
+  "registros": 6,
+  "bloques": 3,
+  "organizaciones": 4,
+  "comprobaciones": 4,
+  "correctas": 4,
+  "pendientes": 0,
+  "errores": 0,
+  "resultados": [
+    {
+      "caso": "R01 respaldo y contraseña correctos",
+      "esperado": true,
+      "obtenido": true,
+      "estado": "OK"
+    },
+    {
+      "caso": "R02 contraseña incorrecta",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "R03 identidad recuperada diferente a la autorizada",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    },
+    {
+      "caso": "R04 respaldo cifrado manipulado",
+      "esperado": false,
+      "obtenido": false,
+      "estado": "OK"
+    }
+  ]
+}

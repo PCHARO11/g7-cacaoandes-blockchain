@@ -1,0 +1,6 @@
+$ node --version
+# fecha: 2026-12-05T23:53:30.202Z
+
+v24.23.0
+
+# código de salida: 0

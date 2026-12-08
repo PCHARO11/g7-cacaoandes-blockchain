@@ -1,0 +1,14 @@
+$ node scripts/ejecutar.mjs --grupo=C
+# fecha: 2026-12-05T23:53:31.803Z
+
+[OK] C01 historial íntegro y certificado
+[OK] C02 alteración de un registro
+[OK] C03 recálculo de hashes no renueva firmas
+[OK] C04 truncamiento frente a checkpoint confiable
+[OK] C05 un prefijo válido requiere referencia para detectar truncamiento
+[OK] C06 evento repetido aunque se vuelva a firmar el bloque
+
+Comprobaciones correctas: 6/6
+Grupo comprobado. Ejecute sin --grupo para generar todas las evidencias.
+
+# código de salida: 0
